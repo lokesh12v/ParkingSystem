@@ -1,0 +1,29 @@
+div {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;              /* space between cards */
+  flex-wrap: wrap;        /* wrap on smaller screens */
+  margin-top: 20px;
+  padding: 100px;
+}
+.card {
+  display: flex;
+  flex-direction: column;   /* content inside card vertical */
+  justify-content: center;
+  align-items: center;
+  background-color: aqua;
+  border-radius: 12px;
+  width: 220px;
+  text-align: center;
+  padding:  5px;
+  cursor:pointer;
+}
+.card h2 {
+  margin-bottom: 0px;
+}
+.card h3 {
+  
+  margin-top:  0;
+}
+

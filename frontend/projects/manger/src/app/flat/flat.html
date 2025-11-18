@@ -1,0 +1,22 @@
+<table>
+  <thead>
+    <tr>
+      <th>Flat No</th>
+      <th>Floor No</th>
+      <th>Block Name</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let flat of flats">
+      <td>{{flat.FlatNo}}</td>
+      <td>{{flat.FloorNo}}</td>
+      <td>{{flat.BlockName}}</td>
+      <td>
+        <button [routerLink]="['/flat',flat._id,'parkings']">ViewParkings</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<button class="back" routerLink="/">Back</button>
+

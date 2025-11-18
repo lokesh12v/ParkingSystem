@@ -1,0 +1,18 @@
+<table>
+  <thead>
+    <tr>
+      <th>Block Name</th>
+      <th>Total Flats</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let block of blocks">
+      <td>{{block.BlockName}}</td>
+     <td> {{block.TotalFlats}}</td>
+      <td>
+        <button [routerLink]="['/blocks', block._id, 'flats']">View</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

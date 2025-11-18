@@ -1,0 +1,22 @@
+
+
+<table>
+  <thead>
+    <tr>
+      <th>SlotName</th>
+      <th>ParkingNo</th>
+      <th>VehicleType</th>
+      <th>VehicleNumber</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let slot of slots">
+      <td>{{slot.SlotName}}</td>
+      <td>{{slot.ParkingNo}}</td>
+      <td>{{slot.VehicleType}}</td>
+      <td>{{slot.VehicleNumber}}</td>
+    </tr>
+  </tbody>
+</table>
+<button class="back" routerLink="/">Back</button>
+<button class="add"routerLink="/parkings/:parkingid/slots/addslot">AddSlot</button>

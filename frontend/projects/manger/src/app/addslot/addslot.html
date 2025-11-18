@@ -1,0 +1,17 @@
+<div>
+<form [formGroup]="addslot" (ngSubmit)="onSubmit()">
+    <div>
+    <label for="">SlotName</label>
+    <input type="text" placeholder="Bike" formControlName="SlotName">
+    </div>
+    <div>
+    <label for="">VehicleType</label>
+    <input type="text" placeholder="TwoWheeler" formControlName="VehicleType">
+    </div>
+    <div>
+    <label for="">VehicleNumber</label>
+    <input type="text" placeholder="KA-01-1234" formControlName="VehicleNumber">
+    </div>
+    <button type="submit">submit</button>
+</form>
+</div>
